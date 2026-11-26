@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi, I'm Marvee 👋
 
-<!--
-**marveelou/marveelou** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+VoIP and contact-center engineer focused on **VICIdial**, **Asterisk** and **Kamailio**, building the tooling that keeps dialers fast, reliable and compliant.
 
-Here are some ideas to get you started:
+**What I work on**
+- Custom answering-machine detection (Python AGI) for high-volume outbound dialing
+- Real-time and compliance reporting for VICIdial (AMD, TCPA, DNC, 24-hour call limits)
+- SIP routing and load balancing with Kamailio dispatcher
+- NOC monitoring and automation for multi-server dialer clusters
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tools:** Python · PHP · MariaDB/MySQL · Bash · Asterisk/AGI · Kamailio · Linux (openSUSE/ViciBox)
+
+📫 Connect with me on [LinkedIn](https://www.linkedin.com/in/marvee-lou-ventures-bbbb6486/)
